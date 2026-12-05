@@ -1,41 +1,91 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Whitewater Rafting Vacations | Home</title>
+    <meta name="description" content="Experience thrilling white water rafting adventures with White Water Rafting. Explore guided river trips, sign up for our newsletter, and plan your next outdoor escape.">
+    <meta name="author" content="Dan Eliezer Mutambu Mbula">
+    <title>Home - White Water Rafting</title>
     <link rel="stylesheet" href="styles/rafting.css">
 </head>
+
 <body>
     <header>
-        <img src="images/logo.png" alt="Rafting Site Logo">
+        <div class="logo-box">
+            <img src="images/logo.png" alt="Rafting Site Logo">
+        </div>
         <nav>
             <a href="index.html">Home</a>
             <a href="about.html">About Us</a>
-            <a href="#">Trips</a>
-            <a href="#">Contact Us</a>
+            <a href="trips.html">Trips</a>
+            <a href="contact.html">Contact Us</a>
         </nav>
     </header>
 
-    <div class="grid">
-        <main>
-            <h1>Dive Into Adventure</h1>
-            <p>Experience the thrill of white water rafting with safety, excitement, and unforgettable scenic views. Join our expert guides for the adventure of a lifetime.</p>
-        </main>
-        <aside>
-            <h2>Safety First</h2>
-            <p>Your safety is our top priority. All trips include professional guides, top-tier equipment, and comprehensive safety briefings before hitting the rapids.</p>
-        </aside>
-    </div>
+    <main>
+        <section class="hero">
+            <img src="images/hero.jpg" alt="White water rafters paddling through exciting river rapids">
+            <h1>Conquer the Rapids with White Water Rafting</h1>
+            <article>
+                <img src="images/happy-client.jpg" alt="Happy rafters enjoying a river excursion">
+                <p>From first-time paddlers to seasoned thrill-seekers, our certified river guides deliver safe, memorable journeys through dramatic canyons and lively white water.</p>
+            </article>
+        </section>
+
+        <section class="newsletter-cta-band">
+            <div class="cta-box">
+                <h2>Ready for Your Next River Adventure?</h2>
+                <p>Discover half-day family floats, full-day canyon runs, and high-energy rapids tailored to your experience level.</p>
+                <a href="trips.html" class="cta-link">Explore Our Trips</a>
+            </div>
+
+            <div class="newsletter-box">
+                <h2>Join Our River Newsletter</h2>
+                <p>Get seasonal water updates, trip openings, and safety tips delivered to your inbox.</p>
+                <form action="#" method="post" class="newsletter-form">
+                    <div class="form-group">
+                        <label for="newsletter-name">Name:</label>
+                        <input type="text" id="newsletter-name" name="newsletter-name" placeholder="Your name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="newsletter-email">Email:</label>
+                        <input type="email" id="newsletter-email" name="newsletter-email" placeholder="you@example.com" required>
+                    </div>
+                    <button type="submit" class="submit-btn">Subscribe</button>
+                </form>
+            </div>
+        </section>
+
+        <section class="home-features">
+            <h2>Why Paddle With Us</h2>
+            <div class="home-grid">
+                <figure>
+                    <img src="images/employee1.jpg" alt="Rafting crew navigating turbulent white water waves">
+                    <figcaption><strong>Guided Rapids &amp; Safety First:</strong> Every trip is led by trained guides using inspected gear and clear safety briefings so you can focus on the excitement.</figcaption>
+                </figure>
+                <figure>
+                    <img src="images/employee2.jpg" alt="Scenic canyon river stretch during a rafting trip">
+                    <figcaption><strong>Unforgettable Canyon Scenery:</strong> Paddle past towering cliffs, quiet wildlife coves, and sun-drenched riverbanks that you can only experience from the water.</figcaption>
+                </figure>
+            </div>
+        </section>
+    </main>
 
     <footer>
-        <p>&copy; 2026 | Whitewater Rafting Company | Dan Eliezer</p>
-        <div class="social-links">
-            <a href="https://facebook.com" target="_blank"><img src="images/facebook.svg" alt="Facebook"></a>
-            <a href="https://instagram.com" target="_blank"><img src="images/instagram.svg" alt="Instagram"></a>
-            <a href="https://linkedin.com" target="_blank"><img src="images/linkedin.png" alt="LinkedIn"></a>
-        </div>
+        <p>&copy; 2026 White Water Rafting. All rights reserved. | Dan Eliezer Mutambu Mbula</p>
+        <nav class="social-links socialmedia">
+            <a href="https://facebook.com" target="_blank">
+                <img src="images/facebook.svg" alt="Facebook Icon">
+            </a>
+            <a href="https://instagram.com" target="_blank">
+                <img src="images/instagram.svg" alt="Instagram Icon">
+            </a>
+            <a href="https://linkedin.com" target="_blank">
+                <img src="images/linkedin.png" alt="LinkedIn Icon">
+            </a>
+        </nav>
     </footer>
 </body>
-</html>
 
+</html>
